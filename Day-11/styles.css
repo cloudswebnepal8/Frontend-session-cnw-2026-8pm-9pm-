@@ -1,0 +1,63 @@
+/* @media (condition){
+    properties
+} */
+
+/* div{
+
+} */
+
+/* tablet screens  */
+/* @media (min-width:600px) and (max-width:900px) {
+    div {
+        background-color: red;
+        padding: 10px;
+    }
+
+    h1 {
+        color: greenyellow;
+    }
+
+} */
+
+/* .container {
+    display: grid;
+    
+} */
+
+.card{
+    background-color: red;
+    padding: 10px;
+    margin: 20px;
+}
+
+
+
+
+/* mobile first view  */
+/* @media (max-width:600px) {
+    .container {
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+} */
+
+
+/* tablets  */
+@media (max-width:600px) {
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .card {
+        background-color: rgb(8, 223, 22);
+     
+    }
+}
+
+
+
+/* tablets(601px-900px )      2 columns  */
+/* laptops(901px-1200px )     3 columns  */
+/* desktop(>1200px)           4 columns  */

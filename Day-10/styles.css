@@ -1,0 +1,31 @@
+/* selector  */
+.button-one{
+    border: none;
+    background-color: rgb(11, 240, 76);
+    padding: 10px;
+    color: white;
+    font-weight: 800;
+
+
+}
+.button-two{
+
+}
+.button-one:hover{
+    background-color: green;
+    transform: scale(1.05);
+    transition-duration: 0.5s;
+}
+
+div{
+    background-color: aqua;
+    border: 1px solid green;
+    /* height: 100px; */
+    padding: 30px;
+    margin-top: 150px;
+    /* text-align: center */
+    display: flex;
+
+    gap: 20px;
+    justify-content: center;
+}

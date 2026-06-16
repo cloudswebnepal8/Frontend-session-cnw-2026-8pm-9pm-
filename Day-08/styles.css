@@ -1,0 +1,64 @@
+/* selecotr */
+/* element selector,class selector and id selector */
+
+/* css syntax */
+/* selector{
+    property:value;
+} */
+
+/* h1{
+    color: red;
+} */
+/*  
+form {
+    padding: 10px;
+    height: 400px;
+    width: 400px;
+    margin: 10px auto;
+    border-radius: 3px;
+    border: 2px solid rgb(29, 163, 207);
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    color: gray;
+    text-align: center;
+}
+
+.fullname {
+    display: flex;
+    gap: 10px;
+
+}
+
+.firstname,
+.lastname {
+    display: flex;
+    flex-direction: column;
+}
+
+.dob {
+    display: flex;
+    flex-direction: column;
+}
+
+.dobs input::placeholder {
+    color: #999;
+  font-size: 14px;
+  
+} */
+ /* input{
+  width: 300px;
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+} */
+
+input::placeholder{
+  color: #999;
+  font-size: 14px;
+}
